@@ -1,0 +1,6 @@
+{
+  "name": "TeamMind AI",
+  "description": "AI-powered Organizational Behavior diagnostics, conflict resolution action plans, and manager conversation coaching for HR leaders and managers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
